@@ -1110,18 +1110,17 @@ a,button,.btn,[role=button],summary,label,.tier{touch-action:manipulation;-webki
 .inf-many svg{width:5.5rem;height:auto}
 .inf-many .lobe{fill:var(--card);stroke:var(--acc);stroke-width:14}
 @media (prefers-reduced-motion:reduce){.inf .rp,.inf .cx{transition:none}}
-</style><style>.hdr .hdr-login{order:9;flex:none;display:inline-flex;align-items:center;min-height:2.5rem;padding:0 1rem;border-radius:var(--br,99px);border:1px solid var(--rule,var(--line));background:transparent;color:inherit;cursor:pointer;font:inherit;font-weight:600;font-size:.9rem;white-space:nowrap;text-decoration:none}.hdr .hdr-login:hover{border-color:currentColor}</style>
+</style><style>.hdr .hdr-acct{order:9;display:inline-flex;gap:.4rem;flex:none}@media (max-width:560px){.hdr{flex-wrap:wrap}.hdr .hdr-acct{order:10;flex:1 0 100%;justify-content:flex-end;margin-top:.35rem}}.hdr .hdr-login{order:9;flex:none;display:inline-flex;align-items:center;min-height:2.5rem;padding:0 1rem;border-radius:var(--br,99px);border:1px solid var(--rule,var(--line));background:transparent;color:inherit;cursor:pointer;font:inherit;font-weight:600;font-size:.9rem;white-space:nowrap;text-decoration:none}.hdr .hdr-login:hover{border-color:currentColor}</style>
 </head>
 <body class="citrus">
 <script>try{if(!localStorage.getItem("cbProfile"))document.documentElement.classList.add("wg")}catch(e){}</script>
 <script>try{localStorage.removeItem("cbDesign");document.body.removeAttribute("data-design")}catch(e){}window.__dzInit=0;</script>
 <canvas id="bg" aria-hidden="true"></canvas><canvas id="fx" aria-hidden="true"></canvas>
 <a class="skip" href="#setup">Skip to content</a>
-<div class="own-cap">This website is owned by the person who owns this website. <a href="https://elevat.ing">elevat.ing</a></div>
 <header class="hdr" id="top">
 <a class="logo" href="#top" aria-label="personaldash.life, home"><svg class="bomb" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="bb" x="3" y="3" width="12" height="15" rx="3"/><rect class="bl" x="17" y="3" width="12" height="9" rx="3"/><rect class="bl" x="3" y="20" width="12" height="9" rx="3"/><rect class="bb" x="17" y="14" width="12" height="15" rx="3"/></svg><span>personal<b>dash</b></span></a>
 <button type="button" class="menubtn" aria-expanded="false" aria-controls="nav">Menu</button>
-<a class="hdr-login" href="https://claudebomb.com/#login" aria-label="Log in at claudebomb.com (coming soon)">Log in</a>
+<span class="hdr-acct"><button type="button" class="hdr-login" data-hmr-signup aria-label="Sign up: create your free account here">Sign up</button><button type="button" class="hdr-login" data-hmr-login aria-label="Log in here">Log in</button></span>
 <nav class="nav" id="nav" aria-label="Main">
 <a href="#problems">Why</a><a href="#products">Products</a><a href="#first">How it works</a><a href="#rules">Our rules</a><a href="#demos">Try it safely</a><a href="#family">Family</a><a href="#closer">Closer</a><a href="#benefits">Benefits</a><a href="#setup">Get it</a>
 </nav>
