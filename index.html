@@ -1,92 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>personaldash.life | Coming in early 2027</title>
-<meta name="description" content="personaldash.life is not finished yet. Our plan: A free personal dashboard for your life. You paste free text into your AI, and it sets up your dashboard within minutes. We are working to have our websites done by early 2027. Tell us what you think, and play a game while you wait.">
-<meta property="og:title" content="personaldash.life | Coming in early 2027">
-<meta property="og:description" content="This site is not finished yet. Until then, here is a game to play.">
-<meta name="theme-color" content="#0b1020">
-<link rel="icon" href="/smash/icons/icon-32.png" sizes="32x32" type="image/png">
-<style>
-*{box-sizing:border-box}
-html,body{height:100%;margin:0}
-body{background:#0b1020;color:#eef2ff;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:flex;flex-direction:column;min-height:100dvh}
-a{color:#9ec5ff}
-a:focus-visible,button:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
-header{padding:14px 16px 12px;padding-top:max(14px,env(safe-area-inset-top));border-bottom:1px solid #26304f;background:#101731}
-.in{max-width:980px;margin:0 auto}
-h1{font-size:1.25rem;margin:0 0 4px;overflow-wrap:anywhere}
-h1 span{color:#ffd166}
-p{margin:4px 0}
-.live{font-size:.9rem;color:#c3cbe6}
-.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
-.btn{display:inline-block;background:#ffd166;color:#1a1a1a;font-weight:700;text-decoration:none;border-radius:999px;padding:10px 18px;min-height:44px;line-height:24px}
-main{flex:1 1 auto;display:flex;min-height:420px}
-iframe{flex:1 1 auto;width:100%;border:0;display:block;background:#0b1020}
-.plan{margin:8px 0 2px}
-.btn.ghost{background:transparent;color:#ffd166;border:2px solid #ffd166;line-height:20px}
-details.say{margin-top:10px}
-details.say summary{cursor:pointer;display:inline-block;list-style:none;background:#ffd166;color:#1a1a1a;font-weight:700;border-radius:999px;padding:10px 18px;min-height:44px;line-height:24px}
-details.say summary::-webkit-details-marker{display:none}
-details.say[open] summary{background:transparent;color:#ffd166;border:2px solid #ffd166;line-height:20px}
-.say form{margin-top:10px;max-width:640px}
-.say label{display:block;font-weight:700;margin:8px 0 4px}
-.say textarea,.say input[type=email]{width:100%;font:inherit;color:#eef2ff;background:#0b1020;border:2px solid #3a4670;border-radius:12px;padding:10px}
-.say textarea{min-height:96px;resize:vertical}
-.say .hp{position:absolute;left:-9999px}
-.say button{margin-top:10px;border:0;cursor:pointer;font:inherit}
-.say .note{font-size:.85rem;color:#c3cbe6}
-.sk{position:absolute;left:-999px}.sk:focus{left:8px;top:8px;background:#fff;color:#000;padding:8px;z-index:9}
-@media (max-width:520px){h1{font-size:1.1rem}body{font-size:15px}}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal Dash: one screen for the things your day depends on</title>
+<meta name="description" content="A free personal dashboard for everyday life: reminders, habits, errands and people, on one page. Try it now; it stays on your device.">
+<meta name="theme-color" content="#f8f8fc">
+<meta name="elv8-standard" content="elv8-site-standard v1 d4da8d88b77cba8f">
+<link rel="stylesheet" href="/dashboard/assets/site.css">
+<style>:root{--bg:#f8f8fc;--ink:#14142b;--muted:#4a4a68;--accent:#4338ca;--accent-ink:#ffffff;--accent-text:#3730a3;--line-strong:#77779a;--link:#3730a3;--line:#e2e2ef;--card:#ffffff;--band:#efeff8;--field:#ffffff;--glow:rgba(67,56,202,.14);--focus:#b4235a}nav.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--card);border-top:1px solid var(--line);padding:.35rem .5rem calc(.35rem + env(safe-area-inset-bottom))}nav.bar ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr);max-width:32rem}nav.bar a{display:flex;align-items:center;justify-content:center;min-height:48px;font-size:.85rem;font-weight:700;color:var(--ink);text-decoration:none;border-radius:10px;text-align:center;line-height:1.2}nav.bar a:hover{background:var(--band)}@media (min-width:48rem){nav.bar{display:none}}</style><style>#cards .done h3{text-decoration:line-through;color:var(--muted)}#cards .actions{margin-top:.6rem}#cards .btn{min-height:44px;padding:.4rem .9rem;font-size:.92rem}</style><script src="/dashboard/assets/dash.js" defer></script>
 </head>
 <body>
-<a class="sk" href="#game">Skip to the game</a>
-<header>
-  <div class="in">
-    <h1><span>personaldash.life</span> is not finished yet</h1>
-    <p>We are a very small team, and we are not done with our mission. We are working to have our websites done by early 2027. Until then, here is a game to play.</p>
-    <p class="plan"><b>Our plan for this site:</b> A free personal dashboard for your life. You paste free text into your AI, and it sets up your dashboard within minutes.</p>
-    <div class="row">
-      <a class="btn ghost" href="https://elevat.ing/">See all our sites at elevat.ing</a>
-      <a class="btn ghost" href="/smash/">Play Fennsmash full screen</a>
-    </div>
-    <details class="say" id="say">
-      <summary>Give us your input</summary>
-      <form id="say-form">
-        <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label for="say-msg">What would you like this site to be? What should we change about the plan?</label>
-        <textarea id="say-msg" name="message" required></textarea>
-        <label for="say-email">Email, only if you want a reply</label>
-        <input id="say-email" type="email" name="email" autocomplete="email">
-        <button class="btn" type="submit">Send</button>
-        <p class="note" id="say-note" role="status">Your words go to our small team. Nothing is sent until you press Send.</p>
-      </form>
-    </details>
-    <p class="live">Live now: <a href="https://ilovedogs.dog/">ilovedogs.dog</a>, <a href="https://elevat.ing/">elevat.ing</a>, and <a href="https://humanity.careers/">humanity.careers</a>.</p>
-  </div>
-</header>
-<main id="game">
-  <iframe src="/smash/" title="Fennsmash, a game where you knock down structures" allow="fullscreen"></iframe>
+<a class="skip" href="#main">Skip to the main content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Personal Dash"><rect width="64" height="64" rx="16" fill="#4338ca"/><rect x="13" y="14" width="17" height="17" rx="4" fill="#ffffff"/><rect x="34" y="14" width="17" height="10" rx="4" fill="#ffffff" opacity=".7"/><rect x="34" y="28" width="17" height="22" rx="4" fill="#ffffff"/><rect x="13" y="35" width="17" height="15" rx="4" fill="#ffffff" opacity=".7"/></svg><span>Personal Dash</span></a>
+<nav class="main" aria-label="Main"><ul><li><a href="#try">Try it</a></li><li><a href="#what">What it is</a></li><li><a href="#not">What it is not</a></li></ul></nav>
+</div></header>
+<main id="main">
+
+<section class="hero"><div class="wrap">
+<div>
+<p class="eyebrow">Personal Dash</p>
+<h1>One screen for the things your day depends on.</h1>
+<p class="lead">Personal Dash is a personal dashboard for everyday life: reminders, health habits, errands and the people you mean to call, on one page you can read at a glance. Later, a personal AI helps keep it up to date.</p>
+<div class="actions"><a class="btn" href="#try">Try it now</a><a class="btn ghost" href="#what">What it is</a></div>
+</div>
+</div></section>
+
+<section id="try" class="alt"><div class="wrap">
+<div class="section-head"><h2>Try it: your dashboard</h2>
+<p>Add a card, mark it done, remove it. Everything stays on this device; nothing is sent anywhere.</p></div>
+<form id="add" class="fb" novalidate>
+<div><label for="c-title">What do you want to keep track of?</label><input id="c-title" type="text" maxlength="120" required></div>
+<div><label for="c-note">A short note <span class="hint">Optional, for example "by Friday".</span></label><input id="c-note" type="text" maxlength="300"></div>
+<div><label for="c-kind">Kind</label><select id="c-kind"><option>Today</option><option>Health</option><option>Errands</option><option>People</option><option>Money</option></select></div>
+<div><button class="btn" type="submit">Add the card</button></div>
+<p class="status" id="dash-status" role="status" aria-live="polite"></p>
+</form>
+<p id="empty" class="muted" hidden>No cards yet. Add your first one above.</p>
+<ul id="cards" class="grid" style="margin-top:1.25rem" aria-label="Your cards"></ul>
+</div></section>
+
+<section id="what"><div class="wrap">
+<div class="section-head"><h2>What it is</h2></div>
+<ul class="grid">
+<li class="card"><h3>At a glance</h3><p>The few things that matter today, big enough to read on a phone in a second.</p></li>
+<li class="card"><h3>Yours</h3><p>You choose what goes on it. In this first version it lives on your own device.</p></li>
+<li class="card"><h3>Helped by AI, later</h3><p>A personal AI will suggest cards, remind you, and tidy up what is done, always asking before it changes anything.</p></li>
+</ul>
+</div></section>
+
+<section id="not" class="alt"><div class="narrow">
+<h2>What it is not</h2>
+<p>Personal Dash is for one person's everyday life. It is not the tool our team uses to run its own work, and it is not a work dashboard. It is free: no ads, no paid tier, nothing to buy.</p>
+</div></section>
+<section id="feedback" class="alt"><div class="narrow">
+<h2>What should your dashboard show?</h2>
+<p>You can send an idea without sharing your name or email.</p>
+<p><a class="btn" href="https://elevat.ing/ideas/?site=personaldash.life">Talk or type an idea</a></p>
+</div></section>
+
 </main>
-<script>
-(function(){
-  var f=document.getElementById('say-form'), n=document.getElementById('say-note'); if(!f) return;
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    if(f.botcheck.checked) return;
-    var b=f.querySelector('button'), msg=f.message.value.trim(); if(!msg) return;
-    b.disabled=true; n.textContent='Sending';
-    var body={access_key:'436d16c6-bfff-4931-aace-95f12a6726ad',subject:'personaldash.life placeholder: visitor input',from_name:'personaldash.life',message:msg,page:location.href,botcheck:''};
-    if(f.email.value.trim()) body.email=f.email.value.trim();
-    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)})
-      .then(function(r){return r.ok;},function(){return false;})
-      .then(function(ok){ if(ok){ f.message.value=''; n.textContent='Sent. Thank you. We read every note.'; } else { n.textContent='That did not send. Please try again in a moment.'; } b.disabled=false; });
-  });
-})();
-</script>
-<script src="https://elevat.ing/js/gate.js?v=29" defer></script>
+<footer class="site"><div class="wrap">
+<details class="origin" id="origin"><summary>Why this domain?</summary><p>personaldash.life: a dashboard is one screen that shows what matters at a glance. This one is personal, and it is for everyday life.</p></details>
+<p><a class="btn ghost" href="#origin">Domain origin: why personaldash.life</a></p>
+<p>Made by the Elevate (ELV8) team, a small team. Free to use for everyone. No ads, no paid tier, nothing to buy.</p>
+
+<ul>
+<li><a href="https://elevat.ing/">Every site we make: elevat.ing</a></li>
+<li><a href="https://universemodel.ai/">The ideas behind our work: universemodel.ai</a></li>
+</ul>
+<p class="small">personaldash.life</p>
+</div></footer>
+
+<script src="https://hmrfamily.life/js/hmr-dock.js?v=6.13.0" data-site="personaldash.life" defer></script>
 </body>
 </html>
